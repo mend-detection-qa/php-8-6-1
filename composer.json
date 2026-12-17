@@ -1,0 +1,30 @@
+{
+  "name": "qa-detection/php-861-platform-pin",
+  "description": "Probe: PHP 8.6.1 runtime platform pin via config.platform with ext-* requirements",
+  "type": "project",
+  "license": "MIT",
+  "require": {
+    "php": "^8.6",
+    "ext-json": "*",
+    "ext-mbstring": "*",
+    "monolog/monolog": "^3.9",
+    "psr/log": "^3.0",
+    "symfony/polyfill-mbstring": "^1.31"
+  },
+  "require-dev": {
+    "ext-ctype": "*",
+    "mockery/mockery": "^1.6"
+  },
+  "config": {
+    "sort-packages": true,
+    "platform": {
+      "php": "8.6.1",
+      "ext-ctype": "8.6.1",
+      "ext-json": "8.6.1",
+      "ext-mbstring": "8.6.1",
+      "lib-pcre": "10.44"
+    }
+  },
+  "minimum-stability": "stable",
+  "prefer-stable": true
+}
